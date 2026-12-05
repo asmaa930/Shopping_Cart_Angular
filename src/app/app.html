@@ -27,7 +27,7 @@
 
                     @for (product of products(); track product.id) {
 
-                    <div class="product col-sm-6 col-lg-4 col-xxl-3">
+                    <div class="product col-sm-6 col-lg-4 col-xxl-3" #productItem>
                         <div class="item border-3 rounded-4">
                             <div class="image rounded-4  text-center">
                                 <img src="assets/{{product.img}}" class="img-fluid" alt="{{product.name}}">
@@ -65,8 +65,8 @@
                                     </div>
                                 </div>
 
-                                <button class="btn delete w-100 rounded-pill py-2 px-3" #remover
-                                    (click)="removeProduct(product.id,remover)">
+                                <button class="btn delete w-100 rounded-pill py-2 px-3" 
+                                    (click)="removeProduct(product.id,productItem)">
 
                                     <i class="fa-solid fa-trash"></i> Remove
                                 </button>

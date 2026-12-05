@@ -81,7 +81,7 @@ export class App {
 
     public removeProduct(productId: number, productEle: HTMLElement) {
 
-        productEle.closest('.product')?.classList.add('remove');
+        productEle.classList.add('remove');
 
         setTimeout(() => {
             this.products.update((val) => {
